@@ -1,1 +1,1 @@
-[[Home|Home]] | [[Installation|Installation]]
+[[Home|Home]] | [[Installation & Execution|Installation & Execution]]
