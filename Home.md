@@ -4,5 +4,6 @@ CSV Exporter is a lightweight utility for Excel 2010/2013 to export a range of c
 
 * [[Installation & Execution|Installation & Execution]]
 * Usage
+* [CHANGELOG](https://github.com/bskinn/excel-csvexporter/blob/master/CHANGELOG.md) (@master)
 * [License](https://github.com/bskinn/excel-csvexporter/blob/master/LICENSE.txt)
 
