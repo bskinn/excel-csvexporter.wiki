@@ -11,6 +11,8 @@ To indicate the desired output folder, click `Select`, browse to the folder, and
 [![Folder Picker](http://i.imgur.com/Lg592rHt.png)](http://i.imgur.com/Lg592rH.png)  
 <sub><strong><em>Folder Picker Dialog</em></strong></sub>
 
+<strong><em>---Begin draft content---</em></strong>
+
 *Enter filename*
 
 *Choose number format and delimiter*
@@ -21,6 +23,7 @@ To indicate the desired output folder, click `Select`, browse to the folder, and
 
 *Click `Export`*
 
+<strong><em>---End draft content---</em></strong>
 
 ### Notes 
 
