@@ -2,6 +2,8 @@
 
 CSV Exporter is a lightweight utility for Excel 2010/2013 to export a range of cells to CSV.  The number format and field separator used in the output file are customizable, and exports can either append to or overwrite the target file.
 
+CSV Exporter has been tested with Excel 2010 and 2013 on Windows 7. Other versions of Excel may or may not work properly.
+
 * [[Installation & Execution|Installation & Execution]]
 * Usage
 * [CHANGELOG](https://github.com/bskinn/excel-csvexporter/blob/master/CHANGELOG.md) (@master)
