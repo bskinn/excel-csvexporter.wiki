@@ -11,22 +11,20 @@ To indicate the desired output folder, click `Select`, browse to the folder, and
 [![Folder Picker](http://i.imgur.com/Lg592rHt.png)](http://i.imgur.com/Lg592rH.png)  
 <sub><strong><em>Folder Picker Dialog</em></strong></sub>
 
-<strong><em>---Begin draft content---</em></strong>
+Enter the output file name, the [number format](https://support.office.com/en-us/article/Number-format-codes-5026bbd6-04bc-48cd-bf33-80f18b4eae68), and the field separator, and indicate append or overwrite.  For the 'General' number format, generally the code `@` works satisfactorily.
 
-*Enter filename*
+[![Output Settings Configured](http://i.imgur.com/gnhvexWt.png)](http://i.imgur.com/gnhvexW.png)  
+<sub><strong><em>Output Settings Entered</em></strong></sub>
 
-*Choose number format and delimiter*
+Select the desired range to export to the indicated file.
 
-*Select append or overwrite*
+[![Exporting a range](http://i.imgur.com/M26Vw9Lt.png)](http://i.imgur.com/M26Vw9L.png)  
+<sub><strong><em>Exporting a Range</em></strong></sub>
 
-*Select the desired range to output in a worksheet*
-
-*Click `Export`*
-
-<strong><em>---End draft content---</em></strong>
+Click `Export`.
 
 ### Notes 
 
 The dialog box for the tool is [modeless](https://msdn.microsoft.com/en-us/library/aa263470(v=vs.60).aspx), so you can leave it open while navigating worksheets and/or opening new workbooks in order to find the data to export.
 
-Alternatively, as long as Excel remains open and no uncaught errors occur, the dialog stays in memory even when it's been closed. Thus, it will remember the folder, filename, and other settings when it's reopened with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>.
+Alternatively, as long as Excel remains open and no uncaught errors occur, the dialog stays in memory even after being closed. Thus, it will remember the folder, filename, and other settings when it's reopened with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>.
