@@ -2,7 +2,7 @@
 
 Install as with any other Excel add-in (images shown are from Win7 and Excel 2013; click any image for a larger version):
 
-1. Download `CSVExporter.xlam` ([@master](https://github.com/bskinn/excel-csvexporter/blob/master/CSVExporter.xlam))
+1. Download `CSVExporter.xlam` ([v1.0.0](https://github.com/bskinn/excel-csvexporter/blob/v1.0.0/CSVExporter.xlam)|[@master](https://github.com/bskinn/excel-csvexporter/blob/master/CSVExporter.xlam))
 
 1. Save to `%USERPROFILE%\Appdata\Roaming\Microsoft\AddIns`
 
