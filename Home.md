@@ -9,3 +9,4 @@ CSV Exporter has been tested with Excel 2010 and 2013 on Windows 7. Other versio
 * [CHANGELOG](https://github.com/bskinn/excel-csvexporter/blob/master/CHANGELOG.md) (@master)
 * [License](https://github.com/bskinn/excel-csvexporter/blob/master/LICENSE.txt)
 
+*Attachment Manager is third-party software, and is neither affiliated with, nor authorized, sponsored, or approved by, Microsoft Corporation.*
