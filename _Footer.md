@@ -1,1 +1,1 @@
-[[Home|Home]] | [[Installation & Execution|Installation & Execution]] | [[Usage|Usage]]
+[[Home|Home]] | [Installation & Execution](https://github.com/bskinn/excel-csvexporter/wiki/Installation-&-Execution) | [[Usage|Usage]]
