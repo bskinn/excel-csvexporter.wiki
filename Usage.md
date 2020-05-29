@@ -2,7 +2,7 @@
 
 To load the CSV Exporter tool, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> with Excel active. 
 
-[![CSV Exporter Initial View](http://i.imgur.com/xObO2n8t.png)](http://i.imgur.com/xObO2n8.png)  
+[![CSV Exporter Initial View](https://i.imgur.com/d7nVmJ2t.png)](https://i.imgur.com/d7nVmJ2.png)  
 <sub><strong><em>Default View</em></strong>  
 <em>Click any image for a larger version, if available.</em></sub>
 
@@ -11,14 +11,11 @@ To indicate the desired output folder, click `Select`, browse to the folder, and
 [![Folder Picker](http://i.imgur.com/Lg592rHt.png)](http://i.imgur.com/Lg592rH.png)  
 <sub><strong><em>Folder Picker Dialog</em></strong></sub>
 
-Enter the output file name, the [number format](https://support.office.com/en-us/article/Number-format-codes-5026bbd6-04bc-48cd-bf33-80f18b4eae68), and the field separator, and indicate append or overwrite.  For the 'General' number format, generally the code `@` works satisfactorily.
-
-[![Output Settings Configured](http://i.imgur.com/gnhvexWt.png)](http://i.imgur.com/gnhvexW.png)  
-<sub><strong><em>Output Settings Entered</em></strong></sub>
+Enter the output file name, the [number format](https://support.office.com/en-us/article/Number-format-codes-5026bbd6-04bc-48cd-bf33-80f18b4eae68), and the field separator, indicate append or overwrite, and set any desired options.  For the 'General' number format, generally the code `@` works satisfactorily. For the header row configuration, the `From` value can be left blank to indicate row 1.
 
 Select the desired range to export to the indicated file.
 
-[![Exporting a range](http://i.imgur.com/M26Vw9Lt.png)](http://i.imgur.com/M26Vw9L.png)  
+[![Exporting a range](https://i.imgur.com/KwVpjF7t.png)](https://i.imgur.com/KwVpjF7.png)  
 <sub><strong><em>Exporting a Range</em></strong></sub>
 
 Click `Export`.
