@@ -6,7 +6,7 @@ CSV Exporter has been tested with Excel 2010 and 2013 on Windows 7, and Excel 20
 
 * [Installation & Execution](https://github.com/bskinn/excel-csvexporter/wiki/Installation-&-Execution)
 * [[Usage|Usage]]
-* [CHANGELOG](https://github.com/bskinn/excel-csvexporter/blob/master/CHANGELOG.md) (@master)
-* [License](https://github.com/bskinn/excel-csvexporter/blob/master/LICENSE.txt)
+* [CHANGELOG](https://github.com/bskinn/excel-csvexporter/blob/main/CHANGELOG.md) (@main)
+* [License](https://github.com/bskinn/excel-csvexporter/blob/main/LICENSE.txt)
 
 *CSV Exporter is third-party software, and is neither affiliated with, nor authorized, sponsored, or approved by, Microsoft Corporation.*
