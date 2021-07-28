@@ -4,7 +4,7 @@ Install as with any other Excel add-in (images shown are from Win7 and Excel 201
 
 1. Download `CSVExporter.xlam` (see [Releases](https://github.com/bskinn/excel-csvexporter/releases))
 
-1. Save to `%USERPROFILE%\Appdata\Roaming\Microsoft\AddIns`
+1. Save to `%USERPROFILE%\AppData\Roaming\Microsoft\AddIns`
 
 1. Open Excel
 
