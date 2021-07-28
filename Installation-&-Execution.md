@@ -19,7 +19,25 @@ Install as with any other Excel add-in (images shown are from Win7 and Excel 201
 
 1. Check the box next to `CSV Exporter` and click `OK`  
     [!['Add-Ins pane' screenshot](http://i.imgur.com/6mTp5jTm.png)](http://i.imgur.com/6mTp5jT.png)
-  
+
+
+## (Optional) Launch Button in Ribbon
+
+If you would prefer to be able to launch CSV Exporter by clicking a button in the Ribbon, or if the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> keystroke combination is misbehaving, follow these steps as well:
+
+1. First, open the `Customize Ribbon` pane of the `Excel Options` dialog.
+
+    a. I prefer to reach it by first dropping down the options menu for the Quick Access Toolbar ...
+        [!['Customize Quick Access Toolbar' screenshot](http://i.imgur.com/mm2eA2Km.png)](http://i.imgur.com/mm2eA2K.png)
+
+    b. ... and then selecting `Customize Ribbon` on the left.
+        [!['Select Customize Ribbon' screenshot](http://i.imgur.com/WdU9UaTm.png)](http://i.imgur.com/WdU9UaT.png)
+
+1. Ensure `Main Tabs` is selected in `Customize the Ribbon`, `Home` is selected within `Main Tabs`, then click `New Group`.
+    [!['Creating new group' screenshot](http://i.imgur.com/T3rMgGZm.png)](http://i.imgur.com/T3rMgGZ.png)
+
+1. ...
+
 ## Execution
 
-Load CSV Exporter within Excel by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>.
+Load CSV Exporter within Excel by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>, or by clicking the custom Ribbon button created via the above steps.
