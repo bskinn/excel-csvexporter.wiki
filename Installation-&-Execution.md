@@ -27,13 +27,13 @@ If you would prefer to be able to launch CSV Exporter by clicking a button in th
 
 1. First, open the `Customize Ribbon` pane of the `Excel Options` dialog.
 
-    a. I prefer to reach it by first dropping down the options menu for the Quick Access Toolbar ...
+    a. I usually reach it by dropping down the options menu for the Quick Access Toolbar ...
         [!['Customize Quick Access Toolbar' screenshot](http://i.imgur.com/mm2eA2Km.png)](http://i.imgur.com/mm2eA2K.png)
 
     b. ... and then selecting `Customize Ribbon` on the left.
         [!['Select Customize Ribbon' screenshot](http://i.imgur.com/WdU9UaTm.png)](http://i.imgur.com/WdU9UaT.png)
 
-1. Ensure `Main Tabs` is selected in `Customize the Ribbon`, `Home` is selected within `Main Tabs`, then click `New Group`.
+1. Ensure `Main Tabs` is selected in `Customize the Ribbon` and `Home` is selected within `Main Tabs`, then click `New Group`.
     [!['Creating new group' screenshot](http://i.imgur.com/T3rMgGZm.png)](http://i.imgur.com/T3rMgGZ.png)
 
 1. ...
